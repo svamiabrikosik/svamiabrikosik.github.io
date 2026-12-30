@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://svamiabrikosik.github.io/ZaryaOS-26-PC/sitemap.xml
+
